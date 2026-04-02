@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eaeaea;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*Navigation bar*/
+.navigation-bar {
+    overflow: hidden;
+    background-color: black;
+}
+
+/*Website title*/
+.nameplate {
+    float: left;
+    display: block;
+    color: #ffffff;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+}
+
+/*Tabs at the top-right of the nav bar*/
+.tab {
+    float: right;
+}
+
+.tab a:hover {
+    background-color: #1a1a1a;
+}
+
+.unique-tab {
+    display: block;
+    color: #f3ece8;
+    background-color: rgb(13, 13, 13);
+    text-align: center;
+    padding: 22px;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    text-decoration: none;
+}
+
+/*Dominant image with the Phantom and Christine*/
+.main-image {
+    height: 75vh;
+    background-position: center;
+    background-size: cover;
+    background-image: url(https://media.cnn.com/api/v1/images/stellar/prod/180504123433-04-hamilton-effect-theater-travel.jpg?q=w_3543,h_1992,x_0,y_0,c_fill);
+}
+
+/*Short description of the show*/
+.description-container {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.description {
+    padding: 30px;
+    letter-spacing: 1px;
+    line-height: 25px;
+    max-width: 1000px;
+    background-color: #eaeaea;
+    text-align: center;
+}
+
+html, body {
+    height: 100%;
+}
+
+h4 {
+    color: #5c5c5c;
+}
+
+/*main 2-column grid with song descriptions*/
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.grid-item {
+    padding: 10px;
+    text-align: center;
+    background-color: black;
+}
+
+.grid-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+.grid-item h3 {
+    font-size: 25px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #eaeaea;
+    padding: 50px;
+    font-size: large;
+    letter-spacing: 1px;
+}
+
+.img2 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.txt2 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.img4 {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.txt4 {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+.img6 {
+    grid-column: 2;
+    grid-row: 6;
+}
+
+.txt6 {
+    grid-column: 1;
+    grid-row: 6;
+}
+
+.alt-text {
+    display: none;
+}
+
+/*Tablet Screen-size*/
+@media (max-width: 1025px) {
+    .tab {
+        float: none;
+    }
+    
+    .nameplate {
+        display: none;
+    }
+
+    /*1-column grid with song lyrics*/
+    .grid-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-gap: 10px;
+        background-color: black;
+        color: #eaeaea;
+        padding: 20px;
+    }
+    
+    .grid-item {
+        padding: 10px;
+        text-align: center;
+        background-color: black;
+    }
+    
+    .grid-item img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .grid-item h3 {
+        font-size: 25px;
+    }
+    
+    .text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #eaeaea;
+        padding: 50px;
+        font-size: large;
+        letter-spacing: 1px;
+    }
+    .img2 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .txt2 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .img4 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .txt4 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .img6 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .txt6 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .main-text {
+        display: none;
+    }
+
+    .alt-text {
+        display: block;
+    }
+}
+
+/*Phone screen-size*/
+@media (max-width: 500px) {   
+    /*1-column grid*/
+    .grid-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-gap: 10px;
+        background-color: black;
+        color: white;
+        padding: 20px;
+    }
+    
+    .grid-item {
+        padding: 10px;
+        text-align: center;
+        background-color: black;
+    }
+    
+    .grid-item img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .text {
+        display: none;
+    }
+}
